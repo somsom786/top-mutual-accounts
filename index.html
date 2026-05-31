@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>top-mutual-accounts</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="scan-shell">
+      <div class="brand">
+        <p class="eyebrow">top-mutual-accounts</p>
+        <h1>Find the accounts your mutuals already trust.</h1>
+      </div>
+
+      <form id="scan-form" class="scan-form">
+        <label for="handle">X handle</label>
+        <div class="handle-row">
+          <input id="handle" type="text" autocomplete="off" spellcheck="false" placeholder="@somsom786" value="@somsom786">
+          <button id="scan-button" class="primary" type="submit">Scan</button>
+        </div>
+      </form>
+
+      <div id="status" class="status" role="status">Ready to scan.</div>
+      <div id="progress" class="progress" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Scan metrics">
+      <article>
+        <span id="metric-following">0</span>
+        <p>Following</p>
+      </article>
+      <article>
+        <span id="metric-mutuals">0</span>
+        <p>Follow-back mutuals</p>
+      </article>
+      <article>
+        <span id="metric-scanned">0</span>
+        <p>Mutuals scanned</p>
+      </article>
+      <article>
+        <span id="metric-found">0</span>
+        <p>Accounts found</p>
+      </article>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <div class="results-header">
+        <div>
+          <h2>Recommended follows</h2>
+          <p id="results-subtitle">Accounts you do not follow yet, ranked by how many of your mutuals follow them.</p>
+        </div>
+      </div>
+
+      <div id="empty-state" class="empty-state">
+        Enter a handle and start a scan.
+      </div>
+      <div id="result-list" class="result-list"></div>
+    </section>
+  </main>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

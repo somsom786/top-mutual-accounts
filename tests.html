@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>top-mutual-accounts tests</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #111815;
+      color: #d7e2dc;
+      font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #7ee0b3;
+    }
+
+    .pass {
+      color: #80d88a;
+    }
+
+    .fail {
+      color: #ff8f7f;
+      font-weight: 700;
+    }
+
+    #summary {
+      margin-top: 16px;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>top-mutual-accounts scanner tests</h1>
+  <pre id="log"></pre>
+  <div id="summary"></div>
+  <script type="module" src="./tests.js"></script>
+</body>
+</html>
